@@ -748,8 +748,8 @@ async function startServer() {
         console.error('❌ فشل الاتصال بقاعدة البيانات:', error.message);
     }
 
-    app.listen(PORT, () => {
-        console.log(`🚀 السيرفر شغال على: http://localhost:${PORT}`);
+    app.listen(PORT, '0.0.0.0', () => {
+        console.log(`🚀 السيرفر شغال على: http://0.0.0.0:${PORT}`);
         console.log(`   جدول الإشعارات: node migrate-v4.js`);
     });
 }
